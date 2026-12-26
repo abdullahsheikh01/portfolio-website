@@ -93,6 +93,16 @@ export const projects: Project[] = [
     video: '/videos/panaversity-exam-practice.mp4',
   },
   {
+    title: 'Pathar Boot Store',
+    description:
+      'A concept boot store where you can turn each pair around in 3D, see how it comes apart, walk through the shop, and find your size.',
+    image: '/images/projects/pathar.webp',
+    imageAlt: 'Pathar storefront showing a 3D tan work boot in front of the word Skardu on a yellow background',
+    tags: ['Next.js', 'Three.js', 'WebGL'],
+    live: 'https://pathar-abdullah-shaikh-abdullah-shaikh.vercel.app/',
+    is_featured_project: false,
+  },
+  {
     title: 'Comforty E-Commerce Store',
     description:
       'A furniture marketplace built for the GIAIC Marketplace Builder Hackathon 2025, with products managed in Sanity and cart state in Redux.',
